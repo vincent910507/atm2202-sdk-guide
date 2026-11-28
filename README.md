@@ -6,7 +6,17 @@
 
 ## 原廠下載來源
 
-Atmosic SDK 原廠下載入口: https://atmosic.com/download/3179/
+[開啟 SDK 原廠下載頁](https://vincent910507.github.io/atm2202-sdk-guide/) → 點擊「前往原廠下載 SDK 5.1.0」。
+
+原廠入口會將帶有 GitHub 來源標頭（Referer）的請求轉向首頁；下載頁的按鈕不傳送來源標頭。
+
+也可以複製下列網址，直接貼到瀏覽器網址列後按 Enter：
+
+```text
+https://atmosic.com/download/3179/
+```
+
+請使用上方下載頁或複製網址的方式；直接從 GitHub 點擊原廠網址可能跳回首頁。
 
 
 
