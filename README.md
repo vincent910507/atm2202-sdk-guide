@@ -6,9 +6,8 @@
 
 ## 原廠下載來源
 
-- [Atmosic SDK 原廠下載入口](https://atmosic.com/download/3179/)
-- [Atmosic 官方網站](https://atmosic.com/)
-- [Atmosic SDK 授權條款](https://atmosic.com/legal_sdk-license/)
+Atmosic SDK 原廠下載入口:https://atmosic.com/download/3179/
+
 
 本專案於 **2026-11-08** 從上述下載入口取得 Atmosic SDK 5.1.0 Windows 套件，解包後的安裝程式名稱為 `AtmosicSDK_Inst_5.1.0.exe`。這是當時成功取得的來源紀錄，不保證該網址目前仍可直接下載。
 
